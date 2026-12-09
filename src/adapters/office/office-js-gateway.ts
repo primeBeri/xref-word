@@ -691,10 +691,13 @@ function controlKind(type: string): "plainText" | "richText" | "other" {
 /**
  * Word's body type for the selection mapped to the core's story (spike 1, research R8): a text
  * box reports "Shape", a comment "Unknown"; a table cell reports "TableCell" and its parent the story.
+ * In a document with more than one section the main text reports "Section" (its parent "MainDoc"),
+ * also as a table cell's parent: sections exist only in the main text.
  */
 function storyOf(type: string, parentType: string | null): SelectionStory {
   switch (type) {
     case "MainDoc":
+    case "Section":
       return "main";
     case "Footnote":
       return "footnote";

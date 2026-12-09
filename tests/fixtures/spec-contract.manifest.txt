@@ -53,6 +53,7 @@ main |  | Normal | Paragraph with an inline picture./
 main |  | Normal | Plain text control body.
 main |  | Normal | Rich text control body.
 main |  | Normal | References made by Word: see section 1.1 and heading Scope.
+main |  | Normal | \x0C
 main | 5 | Heading 1 | Chapter 5
 main |  | Normal | Chapter 5 body.\x02
 main | 5.1 | Heading 2 | Topic 5.1
@@ -90,29 +91,29 @@ first footer |  | Footer |
 
 ## Bookmarks (name | story | covered text)
 _Hlk181818181 | main | Means of escape
-_Ref242951287 | main | Scope
-_Toc242951310 | main | Introduction
-_Toc242951311 | textbox | Heading in a text box
-_Toc242951312 | main | Scope
-_Toc242951313 | main | Definitions
-_Toc242951314 | main | General
-_Toc242951315 | main | Standards
-_Toc242951316 | main | Materials
-_Toc242951317 | main | Concrete
-_Toc242951318 | main | Safety
-_Toc242951319 | main | Means of escape
-_Toc242951320 | main | Structural fire resistance
-_Toc242951321 | main | Fire strategy
-_Toc242951322 | main | Heading with bold word
-_Toc242951323 | main | Heading in a table cell
-_Toc242951324 | main | Chapter 5
-_Toc242951325 | main | Topic 5.1
-_Toc242951326 | main | Topic 5.2
-_Toc242951327 | main | Topic 5.3
-_Toc242951328 | main | Chapter 6
-_Toc242951329 | main | Topic 6.1
-_Toc242951330 | main | Topic 6.2
-_Toc242951331 | main | Topic 6.3
+_Ref247729234 | main | Scope
+_Toc247729257 | main | Introduction
+_Toc247729258 | textbox | Heading in a text box
+_Toc247729259 | main | Scope
+_Toc247729260 | main | Definitions
+_Toc247729261 | main | General
+_Toc247729262 | main | Standards
+_Toc247729263 | main | Materials
+_Toc247729264 | main | Concrete
+_Toc247729265 | main | Safety
+_Toc247729266 | main | Means of escape
+_Toc247729267 | main | Structural fire resistance
+_Toc247729268 | main | Fire strategy
+_Toc247729269 | main | Heading with bold word
+_Toc247729270 | main | Heading in a table cell
+_Toc247729271 | main | Chapter 5
+_Toc247729272 | main | Topic 5.1
+_Toc247729273 | main | Topic 5.2
+_Toc247729274 | main | Topic 5.3
+_Toc247729275 | main | Chapter 6
+_Toc247729276 | main | Topic 6.1
+_Toc247729277 | main | Topic 6.2
+_Toc247729278 | main | Topic 6.3
 Alpha | main | Standards
 PartOfText | main | fire
 WholeParagraph | main | Definitions

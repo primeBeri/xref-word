@@ -333,6 +333,12 @@ KeyboardShortcuts 1.1 = 2408.
   `Endnote`, `Header`, `Footer`, `TableCell` (with `parentOfBodyType: "MainDoc"`), and **`Shape`
   for a text box**, not `Unknown`; a comment reports `Unknown` (style `Other`) and a footnote
   `Footnote`.
+  **Correction (2026-12-09)**: spike 1's document had one section. In a document with several
+  sections the main text reports **`Section`** (parent `MainDoc`) everywhere, also in the first
+  section, and a table cell reports `TableCell` with parent `Section`. Until it was mapped to the
+  main text every place in such a document was declined `unknown` (a real six-section report).
+  `spec-contract` now has a continuous section break, so the contract suite runs on a document
+  with several sections; `spec-300` keeps one, so the scenarios that use it still cover `MainDoc`.
   **Hand checks (2026-10-13)**: with a plain-text content control selected by its title tab,
   the selection was replaced without the warning, so the control was not counted; with the
   cursor inside one, Word wrote the literal text and then refused `insertField` (fields are not

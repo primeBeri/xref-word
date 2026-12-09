@@ -51,6 +51,7 @@ $wdContentText         = -1   # "Heading text"
 $wdNumberRelativeContext = -2 # "Heading number"
 $wdListNoNumbering     = 0
 $wdHeaderFooterPrimary = 1
+$wdSectionBreakContinuous = 3
 $wdOutlineLevel2       = 2
 $wdOutlineLevelBodyText = 10
 $wdWord9TableBehavior  = 1
@@ -450,6 +451,18 @@ function New-SpecDocument([string] $Name, [int] $LastChapter) {
     (Get-ParaEnd $doc $doc.Paragraphs.Last).InsertAfter(' and heading ')
     $null = Invoke-Com (Get-ParaEnd $doc $doc.Paragraphs.Last) 'InsertCrossReference' @($wdRefTypeHeading, $wdContentText, $scopeItem, $true, $false)
     (Get-ParaEnd $doc $doc.Paragraphs.Last).InsertAfter('.')
+
+    if ($Name -eq 'spec-contract') {
+        Enter-Step "$Name : second section"
+        # A continuous section break, in an empty paragraph of its own, before the filler: in a
+        # document with several sections Word reports the main text's body as "Section", not
+        # "MainDoc" (research R8, correction of 2026-12-09). spec-300 keeps one section, so the
+        # scenarios that use it still see "MainDoc". The break's paragraph ends at the break, and
+        # Word adds an empty paragraph after it, which the next Add-Para fills.
+        $p = Add-Para $doc '' $S.Normal
+        $null = Invoke-Com (Get-DocRange $doc $p.Range.Start $p.Range.Start) 'InsertBreak' @($wdSectionBreakContinuous)
+        $script:ReuseLast = $true
+    }
 
     Enter-Step "$Name : filler chapters 5-$LastChapter"
     # Filler: Chapter 5 .. Chapter $LastChapter, each with three topics. Chapters 5 and 6 carry

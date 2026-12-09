@@ -79,7 +79,11 @@ The small copy of `spec-300.docx` that the gateway contract suite runs on, in No
 - the filler stops at Chapter 6 (Chapters 5 and 6 carry the footnote and endnote), so the
   table of contents and its `_Toc…` bookmarks cover only these headings;
 - a body paragraph "Contract fixture." comes just before "Title of the document"; the Word
-  contract harness checks for it to know the right document is open.
+  contract harness checks for it to know the right document is open;
+- a continuous section break, in an empty paragraph of its own, just before "Chapter 5", so the
+  document has two sections. With more than one section Word reports the main text's body as
+  `Section` instead of `MainDoc` (research R8, correction of 2026-12-09), and the suite must run
+  on that. The header and footer of the second section are linked to the first's.
 
 No contract case may depend on a heading after Chapter 6. `spec-300.docx` stays as it is for the
 performance budget and for scenarios that need its size.

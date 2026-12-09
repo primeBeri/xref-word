@@ -250,6 +250,9 @@ export function defineDocumentGatewayContract(
     describe("5. checkInsertionPoint with allowInHeadings off", () => {
       const allowed = [
         [BODY, "main"],
+        // After the fixture's section break: in Word the main text of a document with two
+        // sections reports a "Section" body, in both sections (research R8, 2026-12-09).
+        ["Contract fixture.", "main"],
         ["Footnote text.", "footnote"],
         ["Endnote text.", "endnote"],
         ["Cell text in the main table.", "tableCellInMain"],

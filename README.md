@@ -6,7 +6,7 @@ XRef was called RAD·CUT until October 2026. The feature specs and run logs unde
 
 Press a shortcut, fuzzy-search the document's headings in a palette, press Enter, and a live Word cross-reference is inserted at the cursor. XRef brings the two-keystroke linking habit of PKM tools such as Obsidian and Logseq to Word, without locking documents into an add-in.
 
-> **Status:** [v0.1.0](https://github.com/primeBeri/xref-word/releases/tag/v0.1.0), the MVP for Word on Windows desktop. See [Install](#install).
+> **Status:** [v0.1.1](https://github.com/primeBeri/xref-word/releases/tag/v0.1.1), the MVP for Word on Windows desktop. See [Install](#install).
 
 ## Why
 

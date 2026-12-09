@@ -567,3 +567,23 @@ project (`XRef.DesktopTests`), settings keys, page hooks, catalogue share
   Performance and Scenario test passed, scenarios 20, 23 and 27 included. The one failure was a
   harness self-check asserting the repository folder name contains `·`, stale since the folder was
   renamed; fixed to use a fixed example, and the Harness category then passed (29 of 29).
+## Release 0.1.1: multi-section documents (PR #6), targeted run on the desktop, 2026-12-09
+
+A patch release: in a document with more than one section every place was declined, because
+Word reports the main text's body as `Section` there (research R8, correction of 2026-12-09).
+`spec-contract` now has two sections. Owner's choice for a patch: build checks plus the Contract
+and Scenario categories, no human part.
+
+- `npm test` 675 passed, 4 skipped; lint, typecheck and release build clean (41,245 bytes gzip;
+  `dist/manifest.xml` version 0.1.1.0); `npm run bench` 0.8 ms per keystroke over 500 headings.
+- Contract and Scenario categories on the owner's desktop: 108 tests, 102 passed, 1 failed,
+  5 skipped (the same five as 2026-10-24) in 11 min 33 s. Contract 81 of 81 run passed, the
+  multi-section case included.
+- Failed: scenario 25. Ctrl+click on a reference to "Heading in a text box" stays at the
+  reference instead of jumping. It fails the same way with the previous one-section
+  `spec-contract.docx` and the same code, so it does not come from this release; it passed on
+  2026-10-24. To be looked into separately (a Word update is the likely change).
+- Environment: the release add-in had been installed on this desktop. Removing it left a cached
+  record and its Ctrl+Shift+Y mapping under `%LOCALAPPDATA%\Microsoft\Office\16.0\Wef`, which gave
+  two XRef groups, an "add-in no longer available" error and a failing shortcut contract case
+  until both were cleared.

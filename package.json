@@ -1,6 +1,6 @@
 {
   "name": "xref-word",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "XRef: a keyboard palette for inserting native heading cross-references in Word",
   "license": "SEE LICENSE IN LICENSE",
